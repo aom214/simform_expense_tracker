@@ -8,9 +8,8 @@
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
       rel="stylesheet"
       integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
-      crossorigin="anonymous"
-    />
-    <link rel="stylesheet" href="/css/style.css" />
+      crossorigin="anonymous" />
+    <link rel="stylesheet" href="./css/style.css" />
   </head>
   <body>
     <div class="d-flex">
@@ -21,35 +20,28 @@
             <li class="mb-2">
               <img
                 class="img-fluid"
-                src="/Images/spending.png"
-                alt=""
-                srcset=""
-              />
+                src="./Images/spending.png"
+                alt
+                srcset />
             </li>
             <li class="nav-item">
               <a
                 class="nav-link active d-flex align-items-center gap-2 justify-content-start"
-                href="#"
-                ><img
-                  src="/images/dashboard.png"
-                  alt=""
-                  srcset=""
-                />Dashboard</a
-              >
+                href="#"><img
+                  src="./Images/dashboard.png"
+                  alt
+                  srcset />Dashboard</a>
             </li>
             <li class="nav-item">
               <a class="nav-link gap-2 d-flex justify-content-start" href="#">
-                <img src="/Images/bar-chart.png" alt="" srcset="" />Link</a
-              >
+                <img src="./Images/bar-chart.png" alt srcset />Link</a>
             </li>
             <li class="nav-item">
               <a class="nav-link gap-2 d-flex justify-content-start" href="#">
                 <img
-                  src="/Images/transaction.png "
-                  alt=""
-                  srcset=""
-                />Dropdown</a
-              >
+                  src="./Images/transaction.png "
+                  alt
+                  srcset />Dropdown</a>
             </li>
           </ul>
         </div>
@@ -63,18 +55,15 @@
             <button
               class="navbar-toggler outline-0 shadow-none"
               data-bs-toggle="collapse"
-              data-bs-target="#offcanvasNavbar"
-            >
+              data-bs-target="#offcanvasNavbar">
               <span class="navbar-toggler-icon"></span>
             </button>
-            <a class="navbar-brand d-flex gap-2 align-items-center" href="#"
-              ><img
+            <a class="navbar-brand d-flex gap-2 align-items-center"
+              href="#"><img
                 class="img-fluid"
-                src="/images/spending.png"
-                alt=""
-                srcset=""
-              />Expense Tracker</a
-            >
+                src="./images/spending.png"
+                alt
+                srcset />Expense Tracker</a>
           </div>
         </nav>
 
@@ -87,121 +76,188 @@
                   <div class="col-md-5 col-sm-6 col-12">
                     <h4 class="m-sm-0 text-center mb-2">Transaction List</h4>
                   </div>
-                  <div class="row col-md-7 col-sm-6 col-12 gx-2">
-                    <div class="col-7">
-                      <div class="input-group">
-                        <span class="input-group-text bg-white">
-                          <img
-                            src="/Images/search-interface-symbol.png"
-                            alt=""
-                          />
-                        </span>
-                        <input
-                          type="text"
-                          class="form-control shadow-none"
-                          placeholder="Username"
-                        />
+                  <div class="col-md-7 col-sm-6 col-12 gx-2">
+                    <div class="row">
+                      <div class="col-7">
+                        <div class="input-group">
+                          <span class="input-group-text bg-white">
+                            <img
+                              src="./Images/search-interface-symbol.png"
+                              alt />
+                          </span>
+                          <input
+                            type="text"
+                            class="form-control shadow-none"
+                            placeholder="Username" />
+                        </div>
                       </div>
-                    </div>
 
-                    <div class="col-5">
-                      <button class="btn btn-primary w-100">
-                        Add <span class="trn_text">Transaction</span>
-                      </button>
+                      <div class="col-5">
+                        <button class="btn btn-primary w-100"
+                          data-bs-toggle="modal" data-bs-target="#exampleModal">
+                          Add <span class="trn_text">Transaction</span>
+                        </button>
+                      </div>
                     </div>
                   </div>
                 </div>
               </div>
-
               <div class="container-fluid mt-3">
-  <div class="table-responsive">
-    <table class="w-100" style="min-width: 1000px;">
-                  <thead>
-                    <tr class="bg-light border-bottom">
-                      <th class="pe-5 ps-2 py-3 bg-light">Transaction Type</th>
-                      <th class="pe-5 ps-2">Title</th>
-                      <th class="pe-5 ps-2">Amount</th>
-                      <th class="pe-5 ps-2">Payment Method</th>
-                      <th class="pe-5 ps-2">Notes</th>
-                      <th class="pe-5 ps-2">Date</th>
-                      <th class="pe-5 ps-2">Action</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td class="py-3">Cr</td>
-                      <td>Jfc</td>
-                      <td>5000</td>
-                      <td>Online</td>
-                      <td>Hello</td>
-                      <td>12 Jan 2026</td>
-                      <td class="text-end">
-                        <button class="btn btn-success btn-sm me-2">✏️</button>
-                        <button class="btn btn-danger btn-sm">🗑️</button>
-                      </td>
-                    </tr>
+                <div class="table-responsive">
+                  <table class="table" style="min-width: 800px;">
+                    <thead>
+                      <tr class="bg-light border-bottom">
+                        <th class="pe-5 ps-2 py-3 bg-light">Transaction
+                          Type</th>
+                        <th class="pe-5 ps-2">Title</th>
+                        <th class="pe-5 ps-2">Amount</th>
+                        <th class="pe-5 ps-2">Payment Method</th>
+                        <th class="pe-5 ps-2">Notes</th>
+                        <th class="pe-5 ps-2">Date</th>
+                        <th class="pe-5 ps-2">Action</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td class="py-3">Cr</td>
+                        <td>Jfc</td>
+                        <td>5000</td>
+                        <td>Online</td>
+                        <td>Hello</td>
+                        <td>12 Jan 2026</td>
+                        <td class="text-end">
+                          <button
+                            class="btn btn-success btn-sm me-2">✏️</button>
+                          <button class="btn btn-danger btn-sm">🗑️</button>
+                        </td>
+                      </tr>
 
-                    <tr>
-                      <td class="py-3">Cr</td>
-                      <td>Sdsdsd</td>
-                      <td>10000</td>
-                      <td>Online</td>
-                      <td>Sdsdsd</td>
-                      <td>09 Jan 2026</td>
-                      <td class="text-end">
-                        <button class="btn btn-success btn-sm me-2">✏️</button>
-                        <button class="btn btn-danger btn-sm">🗑️</button>
-                      </td>
-                    </tr>
+                      <tr>
+                        <td class="py-3">Cr</td>
+                        <td>Sdsdsd</td>
+                        <td>10000</td>
+                        <td>Online</td>
+                        <td>Sdsdsd</td>
+                        <td>09 Jan 2026</td>
+                        <td class="text-end">
+                          <button
+                            class="btn btn-success btn-sm me-2">✏️</button>
+                          <button class="btn btn-danger btn-sm">🗑️</button>
+                        </td>
+                      </tr>
 
-                    <tr>
-                      <td class="py-3">Cr</td>
-                      <td>Amazing Ui</td>
-                      <td>1000</td>
-                      <td>Online</td>
-                      <td>Alok Kumar</td>
-                      <td>01 Jan 2026</td>
-                      <td class="text-end">
-                        <button class="btn btn-success btn-sm me-2">✏️</button>
-                        <button class="btn btn-danger btn-sm">🗑️</button>
-                      </td>
-                    </tr>
+                      <tr>
+                        <td class="py-3">Cr</td>
+                        <td>Amazing Ui</td>
+                        <td>1000</td>
+                        <td>Online</td>
+                        <td>Alok Kumar</td>
+                        <td>01 Jan 2026</td>
+                        <td class="text-end">
+                          <button
+                            class="btn btn-success btn-sm me-2">✏️</button>
+                          <button class="btn btn-danger btn-sm">🗑️</button>
+                        </td>
+                      </tr>
 
-                    <tr>
-                      <td class="py-3">Dr</td>
-                      <td>Amazing Ui</td>
-                      <td>5000</td>
-                      <td>Online</td>
-                      <td>Hellosadds</td>
-                      <td>01 Jan 2026</td>
-                      <td class="text-end">
-                        <button class="btn btn-success btn-sm me-2">✏️</button>
-                        <button class="btn btn-danger btn-sm">🗑️</button>
-                      </td>
-                    </tr>
+                      <tr>
+                        <td class="py-3">Dr</td>
+                        <td>Amazing Ui</td>
+                        <td>5000</td>
+                        <td>Online</td>
+                        <td>Hellosadds</td>
+                        <td>01 Jan 2026</td>
+                        <td class="text-end">
+                          <button
+                            class="btn btn-success btn-sm me-2">✏️</button>
+                          <button class="btn btn-danger btn-sm">🗑️</button>
+                        </td>
+                      </tr>
 
-                    <tr>
-                      <td class="py-3">Dr</td>
-                      <td>Sds</td>
-                      <td>2323</td>
-                      <td>Online</td>
-                      <td>Sdsd</td>
-                      <td>01 Jan 2026</td>
-                      <td class="text-end">
-                        <button class="btn btn-success btn-sm me-2">✏️</button>
-                        <button class="btn btn-danger btn-sm">🗑️</button>
-                      </td>
-                    </tr>
-                  </tbody>
-                </table>
+                      <tr>
+                        <td class="py-3">Dr</td>
+                        <td>Sds</td>
+                        <td>2323</td>
+                        <td>Online</td>
+                        <td>Sdsd</td>
+                        <td>01 Jan 2026</td>
+                        <td class="text-end">
+                          <button
+                            class="btn btn-success btn-sm me-2">✏️</button>
+                          <button class="btn btn-danger btn-sm">🗑️</button>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
               </div>
             </div>
-          </div>
-        </main>
+          </main>
+        </div>
       </div>
-    </div>
+      <div class="modal" tabindex="-1" id="exampleModal">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title">Modal title</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal"
+                aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <p><form action>
+                  <div class="container">
+                    <div class="row row-cols-lg-2 gy-2 align-items-center gapclass">
+                      <div class="text-center row justify-content-center">
+                        <div class="input-group">
+                          <span class="input-group-text">Transaction Type</span>
+                          <select name id class="form-select">
+                            <option value>Online</option>
+                            <option value>Cash</option>
+                            <option value>Card</option>
+                            <option value>Credit </option>
+                          </select>
+                        </div>
+                      </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="/js/script.js"></script>
-  </body>
-</html>
+                      <div class="text-center row justify-content-center">
+                        <div class="input-group">
+                          <span class="input-group-text">Title</span>
+                          <input type="text"class="form-control">
+                        </div>
+                      </div>
+
+                      <div class="text-center row justify-content-center">
+                        <div class="input-group">
+                          <span class="input-group-text">Amount</span>
+                          <input type="number"class="form-control">
+                          <span class="input-group-text">₹</span>
+                        </div>
+                      </div>
+                      <div class="text-center row justify-content-center">
+                        <div class="input-group">
+                          <span class="input-group-text">Date</span>
+                          <input type="date"class="form-control">
+                        </div>
+                      </div>
+                    </div>
+                    <div class="text-center row justify-content-center col-12 mt-3">
+                        <label for="" class="form-label">Notes</label>
+                        <textarea name="" id="" rows="10"></textarea>
+                      </div>
+
+                  </div>
+                </form></p>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary"
+                data-bs-dismiss="modal">Close</button>
+              <button type="button" class="btn btn-primary">Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+      <script src="/js/script.js"></script>
+    </body>
+  </html>
